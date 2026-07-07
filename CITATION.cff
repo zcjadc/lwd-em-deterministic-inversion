@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Deterministic LWD EM inversion workflow"
+message: "If you use this software, please cite the associated paper and archived release."
+type: software
+authors:
+  - family-names: Zhao
+    given-names: Chongjin
+  - family-names: Zhang
+    given-names: Luolei
+  - family-names: Liang
+    given-names: Pengfei
+repository-code: "https://github.com/<your-username>/lwd-em-deterministic-inversion"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-XX-XX"

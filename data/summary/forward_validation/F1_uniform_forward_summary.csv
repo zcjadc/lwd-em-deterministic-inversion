@@ -1,0 +1,2 @@
+test,rhoh_ohmm,anisotropy,well_incl_deg,theta_deg,valid_pairs,uniform_1L_vs_artificial_5L_max_rel,uniform_1L_vs_artificial_5L_median_rel,uniform_1L_vs_artificial_5L_max_abs,single_vs_batch_5L_max_rel,single_vs_batch_5L_median_rel,single_vs_batch_5L_max_abs,time_1L_s,time_5L_single_s,time_5L_batch_s,pass_equivalent,pass_single_batch
+F1_uniform_equivalent_and_batch_forward,20.0,1.8,60.0,10.0,21,8.826816841784675e-15,0.0,2.168404344971009e-19,0.0,0.0,0.0,7.851654369005701,0.09515491199272219,6.449202517003869,True,True

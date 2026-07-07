@@ -1,0 +1,6 @@
+test_id,test_name,n_cases,key_metric_1,value_1,key_metric_2,value_2,status
+F1,均匀各向异性介质正演一致性,1,1L-vs-equivalent-5L max rel,8.826816841784675e-15,single-vs-batch max rel,0.0,PASS
+F2,TI 两层局部反射/透射系数连续性,36,max continuity residual,2.3974920387477965e-16,max |R|,0.7477360321875556,PASS
+F3,水平层状全局系数递推一致性,36,recursive-vs-matrix max rel,9.069081124386346e-16,max |global R|,0.0806670438775969,PASS
+F4,索末菲型积分加速收敛性,21,direct final max rel error,3.3865492780761053,accelerated final max rel error,4.945791245361087e-12,PASS
+F5,5–10层与0–90°井斜角正演验证,24,single-vs-batch max rel,0.0,min finite ratio,1.0,PASS

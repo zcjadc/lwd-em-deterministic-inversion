@@ -1,0 +1,2 @@
+layer,mode,n_runs,success_count,success_rate_pct,rhoh_mape_median_pct,rhoh_mape_p90_pct,a_mape_median_pct,a_mape_p90_pct,zb_mae_median_m,zb_mae_p90_m,theta_error_median_deg,theta_error_p90_deg,phi_drop_median_pct,elapsed_median_s,elapsed_p90_s
+10,hybrid,50,3,6.0,13.69780697538387,24.565646463005358,14.079919922523594,22.25616703191712,2.431417033677016,4.759530008815939,0.035669849342111704,0.09035953710710741,99.99999985747618,37.63267487100029,40.19794283580036
