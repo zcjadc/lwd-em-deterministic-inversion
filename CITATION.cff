@@ -1,15 +1,27 @@
 cff-version: 1.2.0
+message: "If you use this software, please cite the archived software release and the associated manuscript."
 title: "Deterministic LWD EM inversion workflow"
-message: "If you use this software, please cite the associated paper and archived release."
 type: software
+version: "1.0.1"
+date-released: "2026-07-31"
+license: MIT
+repository-code: "https://github.com/zcjadc/lwd-em-deterministic-inversion"
+url: "https://github.com/zcjadc/lwd-em-deterministic-inversion"
 authors:
   - family-names: Zhao
     given-names: Chongjin
+  - family-names: Jing
+    given-names: Yuxuan
   - family-names: Zhang
     given-names: Luolei
   - family-names: Liang
     given-names: Pengfei
-repository-code: "https://github.com/<your-username>/lwd-em-deterministic-inversion"
-license: "MIT"
-version: "1.0.0"
-date-released: "2026-XX-XX"
+  - family-names: He
+    given-names: Weihui
+keywords:
+  - logging-while-drilling
+  - electromagnetic inversion
+  - deterministic inversion
+  - anisotropic formation
+  - multichannel response
+  - geosteering
