@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the archived software release and the associated manuscript."
 title: "Deterministic LWD EM inversion workflow"
 type: software
-version: "1.0.1"
+version: "1.0.2"
 date-released: "2026-07-31"
 license: MIT
 repository-code: "https://github.com/zcjadc/lwd-em-deterministic-inversion"
